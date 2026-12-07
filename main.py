@@ -4,7 +4,7 @@ E = os.environ["MAKEFUN_ENV_URL"]
 D = {"b": 1, "B": 2, "w": -1, "W": -2, ".": 0}
 K = ((1, 1), (1, -1), (-1, 1), (-1, -1))
 DK = [i for i in range(64) if (i // 8 + i % 8) % 2 < 1]
-BUD = 7000
+BUD = 12000
 T = {}
 
 
